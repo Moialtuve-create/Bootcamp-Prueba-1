@@ -1,0 +1,11 @@
+{
+  "name": "camiseta-customizer",
+  "version": "1.0.0",
+  "description": "Guardarropa — Diseña tu camiseta perfecta",
+  "scripts": {
+    "start": "serve design_handoff_camiseta_customizer/prototype -l $PORT -s"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
